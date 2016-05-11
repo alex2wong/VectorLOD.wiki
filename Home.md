@@ -21,4 +21,8 @@ Welcome to the VectorLOD wiki!
 
 ## 具体实现和记录
 
-  具体实现过程，包括前端在线简化，已经实现。现在还需要增加post到后台存储的功能
+  具体实现过程，包括前端在线简化，已经实现。现在还需要增加post到后台存储的功能。
+
+## 静态文件服务器
+  Serving Static Content
+  
