@@ -11,6 +11,10 @@ Welcome to the VectorLOD wiki!
 
     浏览器中实现简化可以提高地图拖动时候的 性能，例如原始多边形图层节点数为5W，经过简化只剩下5k个节点。经过简化后的数据通过post提交到后台存入json文件，按照层级存入对应文件夹。
 
+![原始多边形要素](http://ww1.sinaimg.cn/mw690/4507b64ajw1f3rklstm8kj20th0fz0v4.jpg)
+
+![简化后的多边形要素](http://ww2.sinaimg.cn/mw690/4507b64ajw1f3rklsam31j20cl09fglr.jpg)
+
 ***
 
 ## 具体实现和记录
