@@ -25,4 +25,5 @@ Welcome to the VectorLOD wiki!
 
 ## 静态文件服务器
   Serving Static Content
+  上次用python 的wsgi实现了最简单的静态文件服务器，作为系统的后台。。为啥不采用node呢？因为可能未来一两年我都不会用node，公司没有这个业务需求。。用后台语言去写也是可以。那么现在已经实现了text、以及octet-stream流的文件服务，以及前端简化数据产生的不同层级缓存写入后台。
   
